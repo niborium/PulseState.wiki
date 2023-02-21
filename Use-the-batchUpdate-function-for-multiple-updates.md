@@ -1,0 +1,1 @@
+Use the batchUpdate function for multiple updates: If you need to update the state multiple times within a single block of code, you can use the batchUpdate function to batch the updates together and call listeners only once at the end of the batch. This can help improve performance and reduce unnecessary re-renders in your application.
