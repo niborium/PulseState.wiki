@@ -22,7 +22,9 @@ The core features that PulseState currently provides are:
 - Storing any type of data in the state object
 - Batch updating the state for performance optimization
 - Persisting the state to local storage
-These features can be useful for managing state in small to medium-sized applications. However, there may be some additional features that you need for your specific use case that are not provided by PulseState. For example, PulseState does not currently provide support for computed values, actions, or asynchronous actions, which can be helpful for managing more complex state in larger applications.
+These features can be useful for managing state in small to medium-sized applications. 
+
+However, there may be some additional features that you need for your specific use case that are not provided by PulseState. For example, PulseState does not currently provide support for computed values, actions, or asynchronous actions, which can be helpful for managing more complex state in larger applications.
 
 If you need more advanced features for managing state in your application, you may need to consider using a more feature-rich state management library like MobX or Redux. However, if your application only requires basic state management functionality, PulseState can be a good choice for a lightweight and easy-to-use library.
 
